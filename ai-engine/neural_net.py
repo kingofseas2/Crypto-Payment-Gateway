@@ -36,3 +36,4 @@ class PositionalEncoding(nn.Module):
 # Optimized logic batch 2097
 # Optimized logic batch 1339
 # Optimized logic batch 5467
+# Optimized logic batch 2711
